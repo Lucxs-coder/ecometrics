@@ -1,0 +1,13 @@
+{
+  "name": "EcoMetrics",
+  "dataColors": [
+    "#0C806D",
+    "#267DA0",
+    "#D39B47",
+    "#6C8B80",
+    "#8772B4"
+  ],
+  "background": "#F4F7F6",
+  "foreground": "#173B35",
+  "tableAccent": "#0C806D"
+}
