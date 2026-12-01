@@ -1,0 +1,22 @@
+Crie uma medida por vez na tabela EcoDados. Ajuste o formato conforme indicado.
+
+Água (m³) = SUM(EcoDados[Agua_m3])
+// Formato: #,0.00
+
+Energia (kWh) = SUM(EcoDados[Energia_kWh])
+// Formato: #,0
+
+Resíduos (kg) = SUM(EcoDados[Residuos_kg])
+// Formato: #,0.0
+
+Reciclados (kg) = SUM(EcoDados[Reciclados_kg])
+// Formato: #,0.0
+
+Taxa de reciclagem = DIVIDE([Reciclados (kg)], [Resíduos (kg)])
+// Formato: 0.0%
+
+Custo total = SUM(EcoDados[Custo_agua]) + SUM(EcoDados[Custo_energia])
+// Formato: "R$" #,0.00
+
+Custo energia por kWh = DIVIDE(SUM(EcoDados[Custo_energia]), [Energia (kWh)])
+// Formato: "R$" #,0.00
